@@ -4,7 +4,7 @@ I do everything except coding, I don't even know why I'm in a IT School. Maybe b
 Expect me focusing into video games and videos.
 
 
-[My Youtube](https://youtube.com/joleviking) · [My Twitch](https://twitch.tv/joleviking) ·  [No Projects yet](http://joleviking.me/)
+[My Youtube](https://youtube.com/@joleviking) · [My Twitch](https://twitch.tv/joleviking) ·  [No Projects yet](http://joleviking.me/)
 
 <!-- Pour présenter un projet, remplacez les éléments entre crochets puis retirez les lignes qui ouvrent et ferment ce commentaire.
 ### À la une · [Nom du projet]
