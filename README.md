@@ -1,10 +1,8 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101b2b,65:193954,100:66c0f4&amp;height=160&amp;section=header&amp;text=joleviking&amp;fontColor=ffffff&amp;fontSize=48&amp;fontAlignY=42" alt="joleviking" width="100%">
-</p>
+## What I DO
 
-## Ma vitrine
+I do everything except coding, I don't even know why I'm in a IT School. Maybe because i want to learn more about it.
+Excpect me focusing into Video games and videos.
 
-Bienvenue sur mon profil. Vous pouvez parcourir mes projets ou suivre mes dernières contributions sur GitHub.
 
 [Parcourir mes dépôts](https://github.com/joleviking?tab=repositories) · [Voir mon activité](https://github.com/joleviking#js-contribution-activity)
 
