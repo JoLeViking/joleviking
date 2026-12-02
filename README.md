@@ -1,10 +1,11 @@
-## What I DO
+## What I Do
 
 I do everything except coding, I don't even know why I'm in a IT School. Maybe because i want to learn more about it.
 Excpect me focusing into Video games and videos.
 
 
-[Parcourir mes dépôts](https://github.com/joleviking?tab=repositories) · [Voir mon activité](https://github.com/joleviking#js-contribution-activity)
+[My Youtube](https://youtube.com/joleviking) · [My Twitch](https://twitch.tv/joleviking)
+[No Projects yet](http://joleviking.me/) · 
 
 <!-- Pour présenter un projet, remplacez les éléments entre crochets puis retirez les lignes qui ouvrent et ferment ce commentaire.
 ### À la une · [Nom du projet]
